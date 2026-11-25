@@ -107,9 +107,6 @@ WHERE data_fim BETWEEN CURDATE()
 AND DATE_ADD(CURDATE(), INTERVAL 30 DAY);
 
 
-
-
-
 -- Lista  o total de clientes
 SELECT count(*) AS 'TOTAL DE CLIENTES'
 FROM tb_cliente;
