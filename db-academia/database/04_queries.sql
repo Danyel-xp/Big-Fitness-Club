@@ -1,4 +1,3 @@
--- Active: 1791043881066@@127.0.0.1@3306@db_academia
 -- Clientes
 SELECT * 
 FROM tb_cliente;
